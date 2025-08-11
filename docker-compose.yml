@@ -1,0 +1,62 @@
+
+
+services:
+
+    postgres:
+        image: postgres:12.3-alpine
+        container_name: db_ms_whtelabs
+        ports: 
+          - "5432:5432"
+        restart: always
+        environment:
+            POSTGRES_USER: user_ms_whtelabs
+            POSTGRES_PASSWORD: 12345678
+            POSTGRES_DB: db_ms_whtelabs
+            POSTGRES_PORT: 5432
+        volumes:
+            - postgres:/var/lib/postgresql/data
+            - ./init.sql:/docker-entrypoint-initdb.d/init.sql 
+    pgadmin:
+        image: dpage/pgadmin4
+        container_name: db-pgadmin
+        environment: 
+            PGADMIN_DEFAULT_EMAIL: "user_ms_whtelabs@gmail.com"
+            PGADMIN_DEFAULT_PASSWORD: "12345678"
+        links:
+          - postgres
+        ports: 
+            - "80:80"
+        depends_on: 
+            - postgres  
+    ms-service:
+        build: 
+            context: .
+            dockerfile: Dockerfile
+        container_name: ms-service
+        env_file:
+            - .env
+        restart: always
+        links:
+          - postgres
+        ports:
+            - 8000:8000
+        environment:
+            POSTGRES_HOST : postgres
+            POSTGRES_PORT : 5432
+            POSTGRES_USER : user_ms_whtelabs
+            POSTGRES_PASSWORD : 12345678
+            POSTGRES_DB : db_ms_whtelabs
+        # volumes:
+        #     - ms-service:/app
+        #     - node_modules:/app/node_modules
+        depends_on: 
+            - postgres  
+            
+volumes:
+    postgres:
+    # ms-service:
+    # node_modules:
+
+   
+
+   

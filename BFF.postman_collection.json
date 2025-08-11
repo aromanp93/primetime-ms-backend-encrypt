@@ -1,0 +1,149 @@
+{
+  "info": {
+    "_postman_id": "0956de24-e16b-4587-9453-acd657069116",
+    "name": "BFF-primetime-ms-backend-encrypt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "2391607"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts/health",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get all primetime-ms-backend-encrypts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get primetime-ms-backend-encrypt",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts/6",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update primetime-ms-backend-encrypt",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"primetime-ms-backend-encrypt\":{\r\n    \"idConsumer\":\"Whtelabs-Mobile\",\r\n    \"email\":\"usuario2@gmail.com\",\r\n    \"phone\":\"55-5000-7001\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts/1",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create primetime-ms-backend-encrypt",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"primetime-ms-backend-encrypt\":{\r\n    \"name\": \"usuario de prueba\",\r\n    \"idConsumer\":\"WhtelabsMobile\",\r\n    \"email\": \"usuario33@gmail.com\",\r\n    \"password\": \"P455w0rd1234\",\r\n    \"options\":{\r\n            \"active\": \"active\",\r\n            \"block\":\"unblock\",\r\n            \"program\":\"RD1200\"\r\n    }\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete primetime-ms-backend-encrypt",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"usuario26@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:800/v1/primetime-ms-backend-encrypts/1",
+          "host": [
+            "http://localhost:800"
+          ],
+          "path": [
+            "v1",
+            "primetime-ms-backend-encrypts",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
